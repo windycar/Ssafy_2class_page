@@ -1,5 +1,20 @@
 # SSAFY 광주 2반 커뮤니티
 
+<p align="center">
+  <img src="https://repository-images.githubusercontent.com/1309926118/c8bfc0d9-0116-4273-8243-716071f2a2d9" alt="SSAFY 2CLASS 대표 이미지" width="760" />
+</p>
+
+> **기간**: 2026.07 – 운영 중 · **담당 (정용철)**: 사이트 전체 1인 기획·개발·배포·운영  
+> **핵심 기술**: `React` `TypeScript` `Vite` `Tailwind CSS` `Supabase PostgreSQL · Auth · Realtime · RLS` `Vercel Functions`  
+> **배포 링크**: https://ssafy-2class-page.vercel.app/
+
+### 핵심 구현 · 운영 검증 요약
+- **권한·보안 설계**: Supabase Auth·RLS로 일반 회원/관리자 DB 권한을 분리하고, Vercel Functions에서 세션·관리자 역할 재검증 및 비밀키 서버 환경변수 보호
+- **학습·평가 기능**: 특별 모의고사 5세트×30문제(총 150문제) 응시 승인·자동 채점·오답 기록 및 복습 기능 구축, 광주 2반 실제 운영
+- **복구와 회귀 검증**: 운영 DB 이슈 시 사용자 테이블·연결 상태 확인 후 복구, 채점·인증 회귀 테스트 및 회식 투표 RLS 롤백 SQL 테스트 적용
+
+---
+
 > SSAFY 광주 2반 구성원이 함께 사용하는 반 전용 웹 커뮤니티입니다.  
 > 팀 편성, 공동구매, 사진첩, 그라운드 룰, 익명 게시판, 뱅! 보드게임, 학습 문제, 회원/관리자 기능을 하나의 사이트에서 사용할 수 있습니다.
 
